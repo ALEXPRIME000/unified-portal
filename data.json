@@ -1,0 +1,81 @@
+{
+  "updated": "2026-02-16T00:35:00Z",
+  "companies": [
+    {
+      "name": "Pulse Graphix",
+      "status": "Live",
+      "pipeline": 4500,
+      "revenue": 0,
+      "products": 10,
+      "prospects": 20,
+      "dashboard_url": "https://github.com/ALEXPRIME000/pulse-graphix-dashboard"
+    },
+    {
+      "name": "Nexus AI Academy",
+      "status": "In Development",
+      "pipeline": 0,
+      "revenue": 0,
+      "dashboard_url": "#"
+    },
+    {
+      "name": "Invest in Congo",
+      "status": "Ready",
+      "pipeline": 0,
+      "revenue": 0,
+      "dashboard_url": "#"
+    },
+    {
+      "name": "Pulse Architects",
+      "status": "Ready",
+      "pipeline": 0,
+      "revenue": 0,
+      "products": 5000,
+      "customers": 10000,
+      "rating": 4.9,
+      "dashboard_url": "https://github.com/ALEXPRIME000/pulse-architects-dashboard"
+    }
+  ],
+  "combined_metrics": {
+    "total_pipeline": 4500,
+    "active_projects": 15,
+    "completed_tasks": 20,
+    "pending_tasks": 29,
+    "week_goals_progress": "4/7"
+  },
+  "recent_activity": [
+    {
+      "company": "Pulse Graphix",
+      "action": "Dashboard created and pushed",
+      "time": "2026-02-15",
+      "icon": "🎨"
+    },
+    {
+      "company": "Pulse Architects",
+      "action": "Dashboard completed",
+      "time": "2026-02-15",
+      "icon": "🏛️"
+    }
+  ],
+  "upcoming_events": [
+    {
+      "date": "Mon, Feb 17",
+      "company": "Pulse Graphix",
+      "event": "LinkedIn Profile Optimization"
+    },
+    {
+      "date": "Tue, Feb 18",
+      "company": "Pulse Graphix",
+      "event": "First cold calls to prospects"
+    },
+    {
+      "date": "Wed, Feb 19",
+      "company": "Nexus AI",
+      "event": "Framer account setup"
+    },
+    {
+      "date": "Thu, Feb 20",
+      "company": "All",
+      "event": "Company roadmap review"
+    }
+  ]
+}

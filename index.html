@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kabundji's Business Empire | Unified Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🏢 Kabundji's Business Empire</h1>
+    <span id="date-time"></span>
+  </header>
+  
+  <div class="container">
+    <!-- Combined Metrics -->
+    <div class="combined-metrics">
+      <div class="metric-card">
+        <h3>Total Pipeline</h3>
+        <div class="value" id="pipeline-value">€4,500</div>
+      </div>
+      <div class="metric-card">
+        <h3>Active Projects</h3>
+        <div class="value" id="active-projects">15</div>
+      </div>
+      <div class="metric-card">
+        <h3>This Week Goals</h3>
+        <div class="value">4/7</div>
+      </div>
+      <div class="metric-card">
+        <h3>Completed Tasks</h3>
+        <div class="value" id="completed-tasks">20</div>
+      </div>
+      <div class="metric-card">
+        <h3>Total Companies</h3>
+        <div class="value">4</div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <button onclick="alert('Add Lead functionality coming soon')">➕ Add New Lead</button>
+      <button onclick="window.open('https://github.com/ALEXPRIME000', '_blank')">📊 Go to GitHub</button>
+      <button onclick="window.open('https://pulse-graphix-dashboard.vercel.app', '_blank')">🌐 PG Dashboard</button>
+      <button onclick="window.open('https://dashboard-ten-mu-52.vercel.app', '_blank')">🎯 Alex Dashboard</button>
+    </div>
+
+    <!-- Company Cards -->
+    <div class="company-cards">
+      <!-- Pulse Graphix -->
+      <div class="company-card pulse-graphix">
+        <span class="status-badge live">Live</span>
+        <h2>🎨 Pulse Graphix</h2>
+        <p>Creative design agency — Logos, websites, branding, motion graphics</p>
+        <div class="company-stats">
+          <div class="stat">
+            <span class="value">€4,500</span>
+            <span class="label">Pipeline</span>
+          </div>
+          <div class="stat">
+            <span class="value">10</span>
+            <span class="label">Products</span>
+          </div>
+          <div class="stat">
+            <span class="value">20+</span>
+            <span class="label">Prospects</span>
+          </div>
+        </div>
+        <a href="https://github.com/ALEXPRIME000/pulse-graphix-dashboard" class="view-btn pulse-graphix">View Dashboard →</a>
+      </div>
+
+      <!-- Nexus AI Academy -->
+      <div class="company-card nexus-ai">
+        <span class="status-badge dev">In Development</span>
+        <h2>🧠 Nexus AI Academy</h2>
+        <p>AI-powered Learning Management System — Course creation via AI</p>
+        <div class="company-stats">
+          <div class="stat">
+            <span class="value">Beta</span>
+            <span class="label">Status</span>
+          </div>
+          <div class="stat">
+            <span class="value">5</span>
+            <span class="label">Active</span>
+          </div>
+        </div>
+        <a href="#" class="view-btn nexus-ai">Coming Soon →</a>
+      </div>
+
+      <!-- Invest in Congo -->
+      <div class="company-card invest-congo">
+        <span class="status-badge ready">Ready</span>
+        <h2>💰 Invest in Congo</h2>
+        <p>DRC investment platform — Connecting diaspora to opportunities</p>
+        <div class="company-stats">
+          <div class="stat">
+            <span class="value">Ready</span>
+            <span class="label">Status</span>
+          </div>
+          <div class="stat">
+            <span class="value">0</span>
+            <span class="label">Pipeline</span>
+          </div>
+        </div>
+        <a href="#" class="view-btn invest-congo">Coming Soon →</a>
+      </div>
+
+      <!-- Pulse Architects -->
+      <div class="company-card pulse-architects">
+        <span class="status-badge live">Ready</span>
+        <h2>🏛️ Pulse Architects</h2>
+        <p>Architectural plans marketplace — 5,000+ ready-made designs</p>
+        <div class="company-stats">
+          <div class="stat">
+            <span class="value">5,000+</span>
+            <span class="label">Plans</span>
+          </div>
+          <div class="stat">
+            <span class="value">50+</span>
+            <span class="label">Architects</span>
+          </div>
+          <div class="stat">
+            <span class="value">4.9</span>
+            <span class="label">Rating</span>
+          </div>
+        </div>
+        <a href="https://github.com/ALEXPRIME000/pulse-architects-dashboard" class="view-btn pulse-architects">View Dashboard →</a>
+      </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="section">
+      <h2>📈 Recent Activity</h2>
+      <ul class="activity-list">
+        <li class="activity-item">
+          <div class="activity-icon company-1">🎨</div>
+          <div>
+            <strong>Pulse Graphix Dashboard</strong> created and pushed to GitHub
+          </div>
+        </li>
+        <li class="activity-item">
+          <div class="activity-icon company-4">🏛️</div>
+          <div>
+            <strong>Pulse Architects Dashboard</strong> completed with plan metrics
+          </div>
+        </li>
+        <li class="activity-item">
+          <div class="activity-icon company-1">🔗</div>
+          <div>
+            <strong>Cron job set up</strong> for 2-hour dashboard auto-sync
+          </div>
+        </li>
+        <li class="activity-item">
+          <div class="activity-icon company-all">📊</div>
+          <div>
+            <strong>Unified Portal</strong> linking all 4 companies
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Calendar -->
+    <div class="section">
+      <h2>📅 Upcoming This Week</h2>
+      <div class="calendar-events">
+        <div class="event pg">
+          <strong>Mon, Feb 17</strong> — LinkedIn Profile Optimization review
+        </div>
+        <div class="event nexus">
+          <strong>Tue, Feb 18</strong> — First cold calls to Torcy prospects
+        </div>
+        <div class="event invest">
+          <strong>Wed, Feb 19</strong> — Framer account creation
+        </div>
+        <div class="event pa">
+          <strong>Thu, Feb 20</strong> — Company roadmap review (all 4)
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Update date/time
+    function updateDateTime() {
+      const now = new Date();
+      document.getElementById('date-time').textContent = now.toLocaleString('en-US', {
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+    updateDateTime();
+    setInterval(updateDateTime, 60000);
+
+    // Load data from JSON if available
+    fetch('data.json')
+      .then(r => r.json())
+      .then(data => {
+        if (data.pipeline) document.getElementById('pipeline-value').textContent = '€' + data.pipeline.toLocaleString();
+        if (data.projects) document.getElementById('active-projects').textContent = data.projects;
+        if (data.tasks) document.getElementById('completed-tasks').textContent = data.tasks;
+      })
+      .catch(() => console.log('Using default values'));
+  </script>
+</body>
+</html>
